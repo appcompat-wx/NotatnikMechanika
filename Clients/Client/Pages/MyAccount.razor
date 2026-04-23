@@ -1,8 +1,0 @@
-﻿@page "/myaccount"
-@inherits PageBase<MyAccountPageModel>
-
-<MBButton 
-    Label="Wyloguj się" 
-    ButtonStyle="@MBButtonStyle.ContainedRaised" 
-    @onclick="() => PageModel.LogoutCommand.Execute(null)" />
-
